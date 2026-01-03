@@ -1,11 +1,10 @@
-const content = document.querySelector("#content");
+import loadHome from "./home";
+import loadNavBar from "./navbar";
+import "./styles.css";
 
-const heading = document.createElement("h1");
-heading.textContent = "Gravy-Yard";
+function initialiseWebsite() {
+    loadNavBar();
+    loadHome();
+}
 
-const description = document.createElement("p");
-description.textContent = "The most authentic gravy recipes across India.";
-
-content.appendChild(heading);
-content.appendChild(description);
-
+initialiseWebsite();
